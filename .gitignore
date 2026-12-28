@@ -1,0 +1,20 @@
+secrets.md
+/CCA-F/Agentic_loop/.env
+/CCA-F/Readme.md
+/email_reply_agent/client_secret_264146644283-mo5966qaagb9orlhkd0s4q4bj2qrrq4i.apps.googleusercontent.com.json
+/email_reply_agent/keys.txt
+/mcp_practice_weather_app/mcp-client/.env
+/ai_digital_marketer/.env
+/email_reply_agent/Readme.md
+
+# Python
+__pycache__/
+*.pyc
+
+# Environments and secrets
+.venv/
+.env
+
+# Generated outputs
+generated_images/
+*.png
