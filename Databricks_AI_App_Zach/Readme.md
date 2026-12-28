@@ -1,0 +1,2 @@
+1. the password for postgre is npg_1uIyNzZ0PDVa
+2. Connection string: postgresql://pparihar94%40gmail.com@ep-shy-morning-d8qrk4ni.database.us-east-2.cloud.databricks.com/databricks_postgres?sslmode=require

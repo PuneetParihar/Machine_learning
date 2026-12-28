@@ -1,0 +1,11 @@
+.DS_Store
+keys.txt
+client_secret_*.json
+.env
+.env.local
+.env.production
+node_modules/
+.next/
+out/
+keys.txt
+client_secret_232541176870-cj63if9nj97rm2q4t22pe8dc6bb5a9jq.apps.googleusercontent.com.json
